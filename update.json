@@ -1,0 +1,8 @@
+{
+ "versionCode": 8,
+ "versionName": "2.5",
+ "apk": "https://raw.githubusercontent.com/pathakchandru-hub/saira-shop-releases/main/apk/Saira-Shop-2.5.apk",
+ "sha256": "b81753f3bed1dd2609b51bdc3b24b503e8b4e71f638c017976d4d5fab1a2964f",
+ "notes_en": "Google Drive backup, a daily backup copy in Download/SairaShop, backup and update reminders, and an Allow all permissions button. From now on, new versions arrive inside the app.",
+ "notes_ne": "Google Drive ब्याकअप, Download/SairaShop मा दैनिक ब्याकअप कपी, ब्याकअप र अपडेट सम्झना, र 'सबै अनुमति दिनुहोस्' बटन। अबदेखि नयाँ संस्करण एपभित्रै आउँछ।"
+}
