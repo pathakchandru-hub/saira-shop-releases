@@ -4,7 +4,7 @@ name: Publish release
 on:
   push:
     branches: [main]
-    paths: [update.json]
+    paths: [update.json, .github/workflows/release.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -25,8 +25,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           jq -r '.notes_en + "\n\n" + .notes_ne' update.json > notes.txt
+          # fixed name, so .../releases/latest/download/Saira-Shop.apk is always the newest version
+          cp "apk/Saira-Shop-$NAME.apk" Saira-Shop.apk
           if gh release view "v$NAME" >/dev/null 2>&1; then
-            gh release upload "v$NAME" "apk/Saira-Shop-$NAME.apk" update.json --clobber
+            gh release upload "v$NAME" "apk/Saira-Shop-$NAME.apk" Saira-Shop.apk update.json --clobber
           else
-            gh release create "v$NAME" "apk/Saira-Shop-$NAME.apk" update.json --title "Saira Shop $NAME" --notes-file notes.txt --latest
+            gh release create "v$NAME" "apk/Saira-Shop-$NAME.apk" Saira-Shop.apk update.json --title "Saira Shop $NAME" --notes-file notes.txt --latest
           fi
