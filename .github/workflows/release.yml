@@ -1,0 +1,32 @@
+# Turns each new update.json on main into a GitHub release, so installed apps find it at
+# https://github.com/pathakchandru-hub/saira-shop-releases/releases/latest/download/update.json
+name: Publish release
+on:
+  push:
+    branches: [main]
+    paths: [update.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the APK matches update.json
+        run: |
+          NAME=$(jq -r .versionName update.json)
+          APK="apk/Saira-Shop-$NAME.apk"
+          test -f "$APK"
+          echo "$(jq -r .sha256 update.json)  $APK" | sha256sum -c -
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+      - name: Create or update the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          jq -r '.notes_en + "\n\n" + .notes_ne' update.json > notes.txt
+          if gh release view "v$NAME" >/dev/null 2>&1; then
+            gh release upload "v$NAME" "apk/Saira-Shop-$NAME.apk" update.json --clobber
+          else
+            gh release create "v$NAME" "apk/Saira-Shop-$NAME.apk" update.json --title "Saira Shop $NAME" --notes-file notes.txt --latest
+          fi
