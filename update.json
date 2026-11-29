@@ -1,8 +1,8 @@
 {
- "versionCode": 8,
- "versionName": "2.5",
- "apk": "https://raw.githubusercontent.com/pathakchandru-hub/saira-shop-releases/main/apk/Saira-Shop-2.5.apk",
- "sha256": "b81753f3bed1dd2609b51bdc3b24b503e8b4e71f638c017976d4d5fab1a2964f",
- "notes_en": "Google Drive backup, a daily backup copy in Download/SairaShop, backup and update reminders, and an Allow all permissions button. From now on, new versions arrive inside the app.",
- "notes_ne": "Google Drive ब्याकअप, Download/SairaShop मा दैनिक ब्याकअप कपी, ब्याकअप र अपडेट सम्झना, र 'सबै अनुमति दिनुहोस्' बटन। अबदेखि नयाँ संस्करण एपभित्रै आउँछ।"
+ "versionCode": 9,
+ "versionName": "2.6",
+ "apk": "https://raw.githubusercontent.com/pathakchandru-hub/saira-shop-releases/main/apk/Saira-Shop-2.6.apk",
+ "sha256": "96af9cd2c0c65b6441e51e5f127c3a62560db89a5dfc946a4ce75bb8a11e6b6a",
+ "notes_en": "All shop notifications: evening day-close reminder with today's sales, morning low-stock alert, Sunday udharo and follow-up reminders, Monday weekly sales review, backup and update alerts. Choose which ones and the times in Report › Notifications. Tapping a notification opens the right screen.",
+ "notes_ne": "सबै सूचना: बेलुका आजको बिक्रीसहित दिन बन्दको सम्झना, बिहान कम स्टक, आइतबार उधारो र ग्राहक सम्पर्क, सोमबार हप्ताको बिक्री, ब्याकअप र अपडेट सूचना। रिपोर्ट › सूचनामा कुन चाहिने र समय छान्नुहोस्। सूचना थिच्दा सम्बन्धित स्क्रिन खुल्छ।"
 }
