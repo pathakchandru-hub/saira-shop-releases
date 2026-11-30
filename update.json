@@ -1,8 +1,8 @@
 {
- "versionCode": 9,
- "versionName": "2.6",
- "apk": "https://raw.githubusercontent.com/pathakchandru-hub/saira-shop-releases/main/apk/Saira-Shop-2.6.apk",
- "sha256": "96af9cd2c0c65b6441e51e5f127c3a62560db89a5dfc946a4ce75bb8a11e6b6a",
- "notes_en": "All shop notifications: evening day-close reminder with today's sales, morning low-stock alert, Sunday udharo and follow-up reminders, Monday weekly sales review, backup and update alerts. Choose which ones and the times in Report › Notifications. Tapping a notification opens the right screen.",
- "notes_ne": "सबै सूचना: बेलुका आजको बिक्रीसहित दिन बन्दको सम्झना, बिहान कम स्टक, आइतबार उधारो र ग्राहक सम्पर्क, सोमबार हप्ताको बिक्री, ब्याकअप र अपडेट सूचना। रिपोर्ट › सूचनामा कुन चाहिने र समय छान्नुहोस्। सूचना थिच्दा सम्बन्धित स्क्रिन खुल्छ।"
+ "versionCode": 10,
+ "versionName": "2.7",
+ "apk": "https://raw.githubusercontent.com/pathakchandru-hub/saira-shop-releases/main/apk/Saira-Shop-2.7.apk",
+ "sha256": "934d8a28fbefc147048f76e558003db27d390b09ed653dcd090655e03c430acf",
+ "notes_en": "Now installs on older phones too: Android 5.0 and newer (before: Android 8 and newer).",
+ "notes_ne": "अब पुराना फोनमा पनि चल्छ: Android 5.0 वा नयाँ (पहिले Android 8 चाहिन्थ्यो)।"
 }
